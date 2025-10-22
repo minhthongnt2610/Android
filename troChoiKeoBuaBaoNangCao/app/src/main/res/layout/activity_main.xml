@@ -1,0 +1,95 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Kéo Búa Giấy"
+        android:textColor="#00D1FF"
+        android:textSize="50dp" />
+
+    <!-- Thanh màu đỏ -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="15dp"
+        android:background="#FF0000" />
+
+    <!-- Câu hỏi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="1">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Bạn ra gì?"
+            android:layout_margin="20pt"
+            />
+    </LinearLayout>
+    <!-- Các nút chọn Kéo/Búa/Giấy -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+        <ImageButton
+            android:id="@+id/btnKeo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:src="@drawable/keo"
+            android:contentDescription="Kéo"
+            android:background="#808080"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:layout_marginEnd="8dp" />
+
+        <ImageButton
+            android:id="@+id/btnBua"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:src="@drawable/bua"
+            android:contentDescription="Búa"
+            android:background="#808080"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp" />
+
+        <ImageButton
+            android:id="@+id/btnGiay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:src="@drawable/giay"
+            android:contentDescription="Giấy"
+            android:background="#808080"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+    <!-- Nút nghỉ chơi -->
+    <Button
+        android:id="@+id/btnNghiChoi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Nghỉ chơi"
+        android:textColor="#000000"
+        android:textSize="12pt" />
+
+</LinearLayout>

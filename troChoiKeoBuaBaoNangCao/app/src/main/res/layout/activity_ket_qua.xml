@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ActivityKetQua"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    tools:context=".ActivityKetQua">
+
+    <!-- Layout chứa lựa chọn của Bạn và Máy -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp">
+
+        <!-- Cột hiển thị lựa chọn của Bạn -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bạn ra"
+                android:textSize="24sp"
+                android:textColor="#0000FF"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imgBanRa"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Lựa chọn của bạn"
+                tools:src="@drawable/keo" /> <!--Sử dụng tools:src để xem trước hình ảnh-->
+
+        </LinearLayout>
+
+        <!-- Cột hiển thị lựa chọn của Máy -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Máy ra"
+                android:textSize="24sp"
+                android:textColor="#FF0000"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imgMayRa"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Lựa chọn của máy"
+                tools:src="@drawable/bua" /> <!--Sử dụng tools:src để xem trước hình ảnh-->
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Kết quả chung cuộc -->
+    <TextView
+        android:id="@+id/txtKetQua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Kết quả: "
+        android:textSize="28sp"
+        android:textColor="#800080"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Nút trở lại -->
+    <Button
+        android:id="@+id/btnTroLai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trở lại"
+        android:textSize="18sp" />
+
+</LinearLayout>

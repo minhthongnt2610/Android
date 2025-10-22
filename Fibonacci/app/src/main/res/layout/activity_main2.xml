@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/screen2"
+    android:orientation="vertical"
+    tools:context=".MainActivity2">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="N từ MainActivity:"
+        android:textColor="#000000"
+        android:textSize="11pt" />
+
+    <TextView
+        android:id="@+id/txtN"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="N từ MainActivity ở đây"
+        android:textColor="#000000"
+        android:textSize="11pt" />
+
+    <Button
+        android:id="@+id/btnTaoDayFibo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tạo dãy Fibo"
+        android:textColor="#000000"
+        android:textSize="10pt" />
+
+</LinearLayout>
